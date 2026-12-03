@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-03 02:40:21",
+  "updated_at": "2026-12-04 06:39:38",
   "indices": {
     "S&P 500": {
-      "price": 7419.01,
-      "change": 14.81,
-      "percent": 0.2
+      "price": 7405.98,
+      "change": 4.72,
+      "percent": 0.06
     },
     "Nasdaq": {
-      "price": 24735.65,
-      "change": -64.4,
-      "percent": -0.26
+      "price": 24773.02,
+      "change": 84.01,
+      "percent": 0.34
     },
     "Dow Jones": {
-      "price": 51342.08,
-      "change": 406.75,
-      "percent": 0.8
+      "price": 51156.87,
+      "change": -100.45,
+      "percent": -0.2
     },
     "KOSPI": {
-      "price": 5284.58,
+      "price": 5348.86,
       "change": 0.0,
       "percent": 0.0
     },
     "KOSDAQ": {
-      "price": 731.72,
+      "price": 732.2,
       "change": 0.0,
       "percent": 0.0
     },
     "USD/KRW": {
-      "price": 1325.61,
-      "change": 1.63,
-      "percent": 0.12
+      "price": 1317.78,
+      "change": -9.7,
+      "percent": -0.73
     }
   },
   "news": [],
@@ -39,16 +39,16 @@
       "name": "삼프로TV",
       "desc": "실시간 국내외 금융 시황 & 라이브 경제 뉴스",
       "logo": "🎙️",
-      "embedUrl": "https://www.youtube.com/embed/s-qrVw88NKE?autoplay=1&mute=1",
-      "originUrl": "https://www.youtube.com/watch?v=s-qrVw88NKE"
+      "embedUrl": "https://www.youtube.com/embed/p7GyYQAi-Ow?autoplay=1&mute=1",
+      "originUrl": "https://www.youtube.com/watch?v=p7GyYQAi-Ow"
     },
     {
       "id": "syuka",
       "name": "슈카월드",
       "desc": "경제 시사 이슈를 쉽고 재밌게 요약 분석",
       "logo": "🦁",
-      "embedUrl": "https://www.youtube.com/embed/na5UR1_HQ-c?autoplay=1&mute=1",
-      "originUrl": "https://www.youtube.com/watch?v=na5UR1_HQ-c"
+      "embedUrl": "https://www.youtube.com/embed/6VvMoTf9Evc?autoplay=1&mute=1",
+      "originUrl": "https://www.youtube.com/watch?v=6VvMoTf9Evc"
     },
     {
       "id": "ytn",
@@ -63,18 +63,18 @@
       "name": "홍춘욱의 쉬운 경제",
       "desc": "이코노미스트의 시장 분석 및 투자 경제학",
       "logo": "📈",
-      "embedUrl": "https://www.youtube.com/embed/zsJkeTV2B2A?autoplay=1&mute=1",
-      "originUrl": "https://www.youtube.com/watch?v=zsJkeTV2B2A"
+      "embedUrl": "https://www.youtube.com/embed/mhv5XhSJk8Q?autoplay=1&mute=1",
+      "originUrl": "https://www.youtube.com/watch?v=mhv5XhSJk8Q"
     }
   ],
-  "summary": "📢 **오늘 아침 브리핑**\n안녕하세요! 2026년 12월 03일 수요일, 아침 증시 브리핑입니다. 뉴욕 증시는 다우존스가 사상 최고치 경신 흐름을 이어가며 강세를 보였으나, 나스닥은 기술주 조정을 받으며 혼조세로 마감했습니다.\n\n📈 **주요 증시 현황**\n- S&P 500: 7419.01 (+14.81 / +0.2%) 🔴\n- Nasdaq: 24735.65 (-64.4 / -0.26%) 🔵\n- Dow Jones: 51342.08 (+406.75 / +0.8%) 🔴\n- KOSPI: 5284.58 (0.0 / 0.0%) ⚪\n- KOSDAQ: 731.72 (0.0 / 0.0%) ⚪\n- USD/KRW: 1325.61 (+1.63 / +0.12%) 🔴\n\n📰 **주요 이슈 요약**\n미국 증시는 전통 산업 및 우량주 중심의 다우 지수가 강세를 보인 반면, 대형 기술주는 차익 실현 매물이 출회되며 숨 고르기 장세를 연출했습니다. 환율은 소폭 상승하여 1,325원대에서 움직이고 있습니다.\n\n💡 **국내 시장 영향성**\n글로벌 기술주 약세의 영향으로 국내 증시 역시 대형 IT 및 반도체 섹터에서 다소 보수적인 접근이 필요합니다. 다만 다우지수의 강세와 실적 개선 기대주를 중심으로 한 순환매 장세를 대비하시는 것을 추천합니다. 오늘 하루도 성공적인 투자 되세요!",
+  "summary": "📢 **오늘 아침 브리핑**\n안녕하세요! 2026년 12월 04일 목요일 아침 증시 브리핑입니다. 뉴욕증시는 나스닥이 기술주 중심의 매수세로 상승 마감한 반면, 다우는 소폭 하락하며 혼조세를 보였습니다. 원달러 환율은 큰 폭으로 하락하여 외국인 수급에 우호적인 환경이 조성되었습니다.\n\n📈 **주요 증시 현황**\n- S&P 500: 7405.98 (+4.72 / +0.06%) 🔴\n- Nasdaq: 24773.02 (+84.01 / +0.34%) 🔴\n- Dow Jones: 51156.87 (-100.45 / -0.2%) 🔵\n- KOSPI: 5348.86 (0.0 / 0.0%) ⚪\n- KOSDAQ: 732.2 (0.0 / 0.0%) ⚪\n- USD/KRW: 1317.78 (-9.7 / -0.73%) 🔵\n\n📰 **주요 이슈 요약**\n미국 증시에서 기술주를 중심으로 저가 매수세가 유입되며 나스닥이 상승세를 이끌었습니다. 아울러 원달러 환율이 1,310원대 중반으로 하락하면서 국내 증시로의 외국인 자금 유입 기대감이 커지고 있습니다.\n\n💡 **국내 시장 영향성**\n나스닥 상승과 환율 하락의 긍정적 요인이 겹치며 오늘 국내 증시는 대형 기술주를 중심으로 반등 시도가 나타날 것으로 예상됩니다. 환율 하락에 따른 외국인 수급 변화를 중점적으로 체크해 보세요.\n\n오늘도 성공적인 투자 하시고 기분 좋은 하루 보내세요! 😊",
   "recommendations": [
     {
       "name": "삼성전자",
       "ticker": "005930",
       "sector": "반도체",
-      "reason": "미국 증시의 기술주 혼조세 속에서 코스피 대형주들의 숨 고르기가 예상되는 바, 펀더멘털이 탄탄한 국내 대표 반도체 우량주인 삼성전자를 중심으로 한 저가 매수세 유입 가능성을 체크해야 합니다.",
-      "action_plan": "시초가 변동성을 지켜보며 지지선 부근에서 분할 매수로 접근하고, 추격 매수는 자제하세요.",
+      "reason": "미국 나스닥 지수의 상승 마감과 환율 하락(원화 강세)은 외국인 투자자의 국내 대형 기술주 매수에 매우 우호적인 환경을 제공합니다. 반도체 대장주인 삼성전자의 수급 개선이 기대됩니다.",
+      "action_plan": "시초가 흐름을 확인한 뒤 외국인과 기관의 순매수세가 유입되는지 확인하고, 분할 관점으로 접근하는 것을 추천합니다.",
       "related_stocks": [
         {
           "name": "SK하이닉스",
@@ -87,19 +87,19 @@
       ]
     },
     {
-      "name": "현대차",
-      "ticker": "005380",
-      "sector": "자동차",
-      "reason": "뉴욕 증시에서 전통 우량주와 경기 방어/가치주 성격의 다우지수가 강세를 보인 점에 착안하여, 국내 완성차 대표 대형주 역시 안정적인 수급의 수혜를 받을 것으로 기대됩니다.",
-      "action_plan": "기관 및 외국인 수급 동향을 실시간으로 확인하며 눌림목 구간에서 분할 매수 전략을 취하세요.",
+      "name": "LG에너지솔루션",
+      "ticker": "373220",
+      "sector": "이차전지",
+      "reason": "글로벌 기술주 강세 흐름과 원화 강세에 따른 환율 하락 안정이 대형 성장주 전반에 대한 투자 심리를 개선시킬 것으로 보입니다.",
+      "action_plan": "장중 지수 연동성을 체크하며 변동성에 대비해 무리한 추격 매수보다는 눌림목 구간을 활용한 매매가 유리합니다.",
       "related_stocks": [
         {
-          "name": "기아",
-          "ticker": "000270"
+          "name": "삼성SDI",
+          "ticker": "006400"
         },
         {
-          "name": "현대모비스",
-          "ticker": "012330"
+          "name": "LG화학",
+          "ticker": "051910"
         }
       ]
     }
