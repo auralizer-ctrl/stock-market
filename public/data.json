@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-11 20:39:27",
+  "updated_at": "2026-12-12 20:54:46",
   "indices": {
     "S&P 500": {
-      "price": 7046.57,
-      "change": -211.5,
-      "percent": -2.91
+      "price": 7066.17,
+      "change": 19.6,
+      "percent": 0.28
     },
     "Nasdaq": {
-      "price": 23334.34,
-      "change": -729.04,
-      "percent": -3.03
+      "price": 23587.96,
+      "change": 253.62,
+      "percent": 1.09
     },
     "Dow Jones": {
-      "price": 49148.59,
-      "change": -1586.58,
-      "percent": -3.13
+      "price": 48993.88,
+      "change": -154.71,
+      "percent": -0.31
     },
     "KOSPI": {
       "price": 5064.32,
@@ -27,9 +27,9 @@
       "percent": -3.53
     },
     "USD/KRW": {
-      "price": 1323.74,
-      "change": 6.64,
-      "percent": 0.5
+      "price": 1323.7,
+      "change": -2.21,
+      "percent": -0.17
     }
   },
   "news": [],
@@ -39,16 +39,16 @@
       "name": "삼프로TV",
       "desc": "실시간 국내외 금융 시황 & 라이브 경제 뉴스",
       "logo": "🎙️",
-      "embedUrl": "https://www.youtube.com/embed/JaHmetAGiVU?autoplay=1&mute=1",
-      "originUrl": "https://www.youtube.com/watch?v=JaHmetAGiVU"
+      "embedUrl": "https://www.youtube.com/embed/wdVTyZHi0Zc?autoplay=1&mute=1",
+      "originUrl": "https://www.youtube.com/watch?v=wdVTyZHi0Zc"
     },
     {
       "id": "syuka",
       "name": "슈카월드",
       "desc": "경제 시사 이슈를 쉽고 재밌게 요약 분석",
       "logo": "🦁",
-      "embedUrl": "https://www.youtube.com/embed/VSQ0z7HI9cs?autoplay=1&mute=1",
-      "originUrl": "https://www.youtube.com/watch?v=VSQ0z7HI9cs"
+      "embedUrl": "https://www.youtube.com/embed/rf4jGjNm0H8?autoplay=1&mute=1",
+      "originUrl": "https://www.youtube.com/watch?v=rf4jGjNm0H8"
     },
     {
       "id": "ytn",
@@ -63,18 +63,18 @@
       "name": "홍춘욱의 쉬운 경제",
       "desc": "이코노미스트의 시장 분석 및 투자 경제학",
       "logo": "📈",
-      "embedUrl": "https://www.youtube.com/embed/everVKvZsIA?autoplay=1&mute=1",
-      "originUrl": "https://www.youtube.com/watch?v=everVKvZsIA"
+      "embedUrl": "https://www.youtube.com/embed/GbP5mT352sk?autoplay=1&mute=1",
+      "originUrl": "https://www.youtube.com/watch?v=GbP5mT352sk"
     }
   ],
-  "summary": "안녕하세요! 2026년 12월 11일 아침 증시 브리핑입니다. 📢\n\n전일 뉴욕증시는 S&P 500(-2.91%), 나스닥(-3.03%), 다우존스(-3.13%) 모두 큰 폭으로 급락 마감했습니다. 글로벌 증시 전반의 투자 심리가 위축된 가운데, 국내 증시 역시 코스피(-5.36%)와 코스닥(-3.53%)이 동반 급락세를 보이고 있습니다. 원/달러 환율은 1323.74원(+0.5%)으로 상승세를 나타냈습니다.\n\n📈 **주요 증시 현황**\n- S&P 500: 7046.57 (🔴 -2.91%)\n- Nasdaq: 23334.34 (🔴 -3.03%)\n- Dow Jones: 49148.59 (🔴 -3.13%)\n- KOSPI: 5064.32 (🔴 -5.36%)\n- KOSDAQ: 707.88 (🔴 -3.53%)\n- USD/KRW: 1323.74 (🔵 +0.5%)\n\n📰 **주요 이슈 요약**\n글로벌 주요 증시의 급격한 동반 하락은 위험자산 회피 심리를 자극하고 있으며, 환율 상승 압력과 맞물려 국내 시장에도 강한 하방 압력을 가하고 있습니다.\n\n💡 **국내 시장 영향성 및 대응**\n미국 증시의 급락 여파로 국내 지수 역시 큰 폭의 조정을 받고 있습니다. 패닉 매도보다는 지수의 변동성을 주시하며, 외국인 수급 동향과 환율 추이를 꼼꼼히 체크하시기 바랍니다.\n\n오늘 하루도 안전하고 성공적인 투자 되세요! 힘내세요!",
+  "summary": "안녕하세요! 2026년 12월 12일 금요일, 아침 증시 브리핑입니다. 📢\n\n전일 미국 뉴욕증시는 나스닥이 기술주 중심으로 강세를 보이며 상승 마감한 반면, 국내 증시는 코스피와 코스닥 모두 큰 폭의 조정을 받으며 마감되었습니다. 글로벌 기술주 흐름과 국내 증시의 디커플링 현상을 주의 깊게 살펴봐야 하는 하루입니다.\n\n📈 **주요 증시 현황**\n- S&P 500: 7066.17 (+19.6 / +0.28%) 🔴\n- Nasdaq: 23587.96 (+253.62 / +1.09%) 🔴\n- Dow Jones: 48993.88 (-154.71 / -0.31%) 🔵\n- KOSPI: 5064.32 (-286.77 / -5.36%) 🔵\n- KOSDAQ: 707.88 (-25.9 / -3.53%) 🔵\n- USD/KRW: 1323.7 (-2.21 / -0.17%) 🔵\n\n📰 **주요 이슈 요약**\n1. 뉴욕증시에서 기술주 중심의 나스닥이 1% 넘게 상승하며 견조한 흐름을 이어갔습니다.\n2. 반면 국내 증시는 전일 급락세를 보였으나, 환율은 1,320원대 중반으로 하락 안정세를 보이고 있습니다.\n\n💡 **국내 시장 영향성 및 대응**\n미국 기술주의 상승세가 국내 대형 IT 및 반도체 관련주에 긍정적인 저가 매수세를 유입시킬 수 있습니다. 전일 큰 폭으로 하락한 지수에 대한 기술적 반등 여부를 면밀히 체크하시기 바랍니다.\n\n오늘도 성공적인 투자 하시고 기분 좋은 하루 보내세요! ✨",
   "recommendations": [
     {
       "name": "삼성전자",
       "ticker": "005930",
       "sector": "반도체",
-      "reason": "글로벌 증시 급락에 따른 지수 전반의 조정을 받고 있으나, 코스피 대장주로서 시장 하락 진정 시 가장 먼저 반등을 시도할 우량 자산입니다.",
-      "action_plan": "시초가 급락에 따른 무리한 추격 매도보다는 분할 매수 관점으로 접근하며, 오후장 외국인 선물 및 현물 수급의 방향성을 체크하세요.",
+      "reason": "미국 나스닥 지수의 견조한 상승과 기술주 강세 흐름에 힘입어, 전일 급락했던 국내 지수 및 반도체 대형주 중심의 저가 매수세 유입이 예상됩니다.",
+      "action_plan": "시초가 변동성을 확인한 후, 급격한 추격 매수보다는 분할 관점에서 접근하는 전략을 추천합니다.",
       "related_stocks": [
         {
           "name": "SK하이닉스",
@@ -83,23 +83,6 @@
         {
           "name": "한미반도체",
           "ticker": "042700"
-        }
-      ]
-    },
-    {
-      "name": "KB금융",
-      "ticker": "105560",
-      "sector": "금융",
-      "reason": "시장 전체의 폭락 장세 속에서 상대적으로 방어력이 높고 배당 매력이 부각될 수 있는 대표적인 저변동성 대형주입니다.",
-      "action_plan": "지수 급락 국면에서 안전자산 선호 심리가 유입되는지 확인하고, 저점 분할 매수 전략으로 대응하세요.",
-      "related_stocks": [
-        {
-          "name": "신한지주",
-          "ticker": "055550"
-        },
-        {
-          "name": "하나금융지주",
-          "ticker": "086790"
         }
       ]
     }
