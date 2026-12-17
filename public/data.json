@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-16 18:55:30",
+  "updated_at": "2026-12-17 11:38:19",
   "indices": {
     "S&P 500": {
-      "price": NaN,
-      "change": NaN,
-      "percent": NaN
+      "price": 6974.08,
+      "change": 80.62,
+      "percent": 1.17
     },
     "Nasdaq": {
-      "price": NaN,
-      "change": NaN,
-      "percent": NaN
+      "price": 23448.5,
+      "change": 342.07,
+      "percent": 1.48
     },
     "Dow Jones": {
-      "price": NaN,
-      "change": NaN,
-      "percent": NaN
+      "price": 47916.42,
+      "change": 202.91,
+      "percent": 0.43
     },
     "KOSPI": {
-      "price": 5039.69,
-      "change": 0.0,
-      "percent": 0.0
+      "price": 5147.13,
+      "change": 107.44,
+      "percent": 2.13
     },
     "KOSDAQ": {
-      "price": 732.52,
-      "change": 0.0,
-      "percent": 0.0
+      "price": 741.42,
+      "change": 8.9,
+      "percent": 1.21
     },
     "USD/KRW": {
-      "price": 1356.28,
-      "change": 33.04,
-      "percent": 2.5
+      "price": 1348.86,
+      "change": 7.97,
+      "percent": 0.59
     }
   },
   "news": [],
@@ -39,16 +39,16 @@
       "name": "삼프로TV",
       "desc": "실시간 국내외 금융 시황 & 라이브 경제 뉴스",
       "logo": "🎙️",
-      "embedUrl": "https://www.youtube.com/embed/oe7-YlsVOcQ?autoplay=1&mute=1",
-      "originUrl": "https://www.youtube.com/watch?v=oe7-YlsVOcQ"
+      "embedUrl": "https://www.youtube.com/embed/wsGlKmFQC2U?autoplay=1&mute=1",
+      "originUrl": "https://www.youtube.com/watch?v=wsGlKmFQC2U"
     },
     {
       "id": "syuka",
       "name": "슈카월드",
       "desc": "경제 시사 이슈를 쉽고 재밌게 요약 분석",
       "logo": "🦁",
-      "embedUrl": "https://www.youtube.com/embed/eWecZQo_Hsw?autoplay=1&mute=1",
-      "originUrl": "https://www.youtube.com/watch?v=eWecZQo_Hsw"
+      "embedUrl": "https://www.youtube.com/embed/9hx55f67KIE?autoplay=1&mute=1",
+      "originUrl": "https://www.youtube.com/watch?v=9hx55f67KIE"
     },
     {
       "id": "ytn",
@@ -67,14 +67,14 @@
       "originUrl": "https://www.youtube.com/watch?v=XA0ikCF797A"
     }
   ],
-  "summary": "안녕하세요! 2026년 12월 16일 화요일, 아침 증시 브리핑입니다. 📢\n\n오늘 국내 증시는 코스피 5,039.69포인트, 코스닥 732.52포인트로 출발하며, 원/달러 환율은 1,356.28원으로 2.5% 상승 마감하며 환율 변동성에 주의가 필요한 하루입니다.\n\n📈 **주요 증시 현황**\n- KOSPI: 5,039.69 (0.0 / 0.0% ⚪)\n- KOSDAQ: 732.52 (0.0 / 0.0% ⚪)\n- USD/KRW: 1,356.28 (+33.04 / +2.5% 🔴)\n\n📰 **주요 이슈 요약**\n현재 글로벌 금융시장은 주요 경제 지표 발표를 앞두고 관망세를 보이는 가운데, 환율의 급등세가 국내 외국인 수급에 영향을 미칠 수 있는 국면입니다.\n\n💡 **국내 시장 영향성**\n환율 상승(원화 약세) 압력이 강하게 작용하고 있으므로, 수출 중심의 대형 우량주와 환율 수혜주를 중심으로 장 흐름을 모니터링하시는 것을 추천합니다. 오늘도 성공 투자하는 좋은 하루 되세요!",
+  "summary": "🌅 2026년 12월 17일 오늘의 아침 증시 브리핑입니다.\n\n미국 증시는 S&P 500(+1.17%), 나스닥(+1.48%), 다우존스(+0.43%) 모두 강한 상승세를 보이며 마감했습니다. 국내 증시 역시 코스피가 5,100선을 돌파하며 2.13% 급등했고, 코스닥도 1.21% 상승 마감했습니다. 환율은 원/달러 환율이 소폭 상승한 1348.86원을 기록했습니다.\n\n📈 **주요 증시 현황**\n- S&P 500: 6974.08 (+80.62 / +1.17% 🔴)\n- Nasdaq: 23448.5 (+342.07 / +1.48% 🔴)\n- Dow Jones: 47916.42 (+202.91 / +0.43% 🔴)\n- KOSPI: 5147.13 (+107.44 / +2.13% 🔴)\n- KOSDAQ: 741.42 (+8.9 / +1.21% 🔴)\n- USD/KRW: 1348.86 (+7.97 / +0.59% 🔴)\n\n📰 **주요 이슈 요약**\n글로벌 뉴스가 제한된 가운데서도 미국 주요 지수들의 탄탄한 동반 상승세가 위험자산 선호 심리를 자극하며 국내 시장에도 긍정적인 온기를 불어넣고 있습니다.\n\n💡 **국내 시장 영향성**\n미 증시의 강세 랠리 영향으로 국내 증시 역시 투자 심리가 우호적으로 유지될 것으로 보입니다. 다만 환율 변동성이 일부 존재하므로 외국인 수급 동향을 함께 체크하시기 바랍니다.\n\n오늘도 성공적인 투자 하시고 기분 좋은 하루 보내세요! 😊",
   "recommendations": [
     {
       "name": "삼성전자",
       "ticker": "005930",
       "sector": "반도체",
-      "reason": "원/달러 환율이 1,356원대로 크게 상승하면서 달러 결제 비중이 높고 수출 실적 개선이 기대되는 국내 대표 대형 수출주에 우호적인 환경이 조성되었습니다.",
-      "action_plan": "환율 상승에 따른 외국인 수급 변동성을 체크하고, 시초가 눌림목 구간에서 분할 매수로 접근하는 전략이 유리합니다.",
+      "reason": "미국 증시 전반의 기술주 중심 강세(나스닥 +1.48%)와 S&P 500 사상 최고치 경신 흐름에 발맞추어, 국내 반도체 대장주인 삼성전자의 투자 심리 개선과 외국인 자금 유입이 기대됩니다.",
+      "action_plan": "시초가 매수세가 강할 경우 추격 매수보다는 장 초반 눌림목 구간을 활용한 분할 매수 전략을 추천합니다.",
       "related_stocks": [
         {
           "name": "SK하이닉스",
@@ -83,23 +83,6 @@
         {
           "name": "한미반도체",
           "ticker": "042700"
-        }
-      ]
-    },
-    {
-      "name": "현대차",
-      "ticker": "005380",
-      "sector": "자동차",
-      "reason": "원화 약세(고환율) 기조 속에서 해외 시장 가격 경쟁력 유지 및 환차익 효과로 인해 호실적이 기대되는 대표적인 환율 수혜 종목입니다.",
-      "action_plan": "장중 환율 움직임과 연동되어 주가가 움직이는 경향이 크므로 환율 추이를 실시간으로 확인하며 대응하세요.",
-      "related_stocks": [
-        {
-          "name": "기아",
-          "ticker": "000270"
-        },
-        {
-          "name": "현대모비스",
-          "ticker": "012330"
         }
       ]
     }
