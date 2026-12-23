@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-22 12:25:08",
+  "updated_at": "2026-12-23 11:40:48",
   "indices": {
     "S&P 500": {
-      "price": 7349.16,
-      "change": 47.83,
-      "percent": 0.66
+      "price": 7318.07,
+      "change": -31.09,
+      "percent": -0.42
     },
     "Nasdaq": {
-      "price": 25017.28,
-      "change": 129.1,
-      "percent": 0.52
+      "price": 24745.98,
+      "change": -271.3,
+      "percent": -1.08
     },
     "Dow Jones": {
-      "price": 49799.83,
-      "change": 225.2,
-      "percent": 0.45
+      "price": 49781.23,
+      "change": -18.6,
+      "percent": -0.04
     },
     "KOSPI": {
-      "price": 5191.25,
-      "change": -99.09,
-      "percent": -1.87
+      "price": 5198.07,
+      "change": 0.0,
+      "percent": 0.0
     },
     "KOSDAQ": {
-      "price": 746.77,
-      "change": -12.42,
-      "percent": -1.64
+      "price": 735.03,
+      "change": 0.0,
+      "percent": 0.0
     },
     "USD/KRW": {
-      "price": 1337.89,
-      "change": -4.51,
-      "percent": -0.34
+      "price": 1337.51,
+      "change": 6.0,
+      "percent": 0.45
     }
   },
   "news": [],
@@ -39,16 +39,16 @@
       "name": "삼프로TV",
       "desc": "실시간 국내외 금융 시황 & 라이브 경제 뉴스",
       "logo": "🎙️",
-      "embedUrl": "https://www.youtube.com/embed/1LNMj18szMU?autoplay=1&mute=1",
-      "originUrl": "https://www.youtube.com/watch?v=1LNMj18szMU"
+      "embedUrl": "https://www.youtube.com/embed/SgMyW_ijTJY?autoplay=1&mute=1",
+      "originUrl": "https://www.youtube.com/watch?v=SgMyW_ijTJY"
     },
     {
       "id": "syuka",
       "name": "슈카월드",
       "desc": "경제 시사 이슈를 쉽고 재밌게 요약 분석",
       "logo": "🦁",
-      "embedUrl": "https://www.youtube.com/embed/o_G3QC34UQw?autoplay=1&mute=1",
-      "originUrl": "https://www.youtube.com/watch?v=o_G3QC34UQw"
+      "embedUrl": "https://www.youtube.com/embed/nb6ZPXSXMA4?autoplay=1&mute=1",
+      "originUrl": "https://www.youtube.com/watch?v=nb6ZPXSXMA4"
     },
     {
       "id": "ytn",
@@ -63,18 +63,18 @@
       "name": "홍춘욱의 쉬운 경제",
       "desc": "이코노미스트의 시장 분석 및 투자 경제학",
       "logo": "📈",
-      "embedUrl": "https://www.youtube.com/embed/o9YdtSfNmsk?autoplay=1&mute=1",
-      "originUrl": "https://www.youtube.com/watch?v=o9YdtSfNmsk"
+      "embedUrl": "https://www.youtube.com/embed/WQSj96IUBrM?autoplay=1&mute=1",
+      "originUrl": "https://www.youtube.com/watch?v=WQSj96IUBrM"
     }
   ],
-  "summary": "📢 **오늘 아침 브리핑**\n안녕하세요! 2026년 12월 22일 월요일 아침 증시 브리핑입니다. 뉴욕증시는 연말 훈풍과 함께 기술주 중심의 매수세가 유입되며 일제히 상승 마감했습니다.\n\n📈 **주요 증시 현황**\n- S&P 500: 7349.16 (+47.83 / +0.66%) 🔴\n- Nasdaq: 25017.28 (+129.1 / +0.52%) 🔴\n- Dow Jones: 49799.83 (+225.2 / +0.45%) 🔴\n- KOSPI: 5191.25 (-99.09 / -1.87%) 🔵\n- KOSDAQ: 746.77 (-12.42 / -1.64%) 🔵\n- USD/KRW: 1337.89 (-4.51 / -0.34%) 🔵\n\n📰 **주요 이슈 요약**\n1. 뉴욕 증시 강세: 미국 주요 지수가 연이어 상승세를 기록하며 글로벌 투자 심리가 개선되었습니다.\n2. 환율 하락 안정: 원달러 환율이 하락하며 국내 증시의 외국인 수급에 긍정적인 환경이 조성되고 있습니다.\n\n💡 **국내 시장 영향성**\n미 증시의 탄탄한 상승세와 환율 하락 안정세는 지난 거래일 조정을 받았던 국내 증시에 저가 매수세를 유입시키는 동력이 될 것으로 기대됩니다. 기술주를 중심으로 반등 흐름을 체크해 보세요.\n\n오늘도 성공적인 투자 하시고 기분 좋은 하루 보내세요! 😊",
+  "summary": "안녕하세요! 2026년 12월 23일 화요일 아침 증시 브리핑입니다. 📢\n\n전일 미국 증시는 뉴욕 증시 주요 지수가 조정을 받으며 마감했습니다. S&P 500(-0.42%)과 나스닥(-1.08%)이 하락세를 보였고, 다우존스는 보합권(-0.04%)에서 마감했습니다. 원/달러 환율은 1,337.51원(+0.45%)으로 소폭 상승했습니다. 📈\n\n📈 **주요 증시 현황**\n- S&P 500: 7318.07 (-31.09 / -0.42% 🔵)\n- Nasdaq: 24745.98 (-271.3 / -1.08% 🔵)\n- Dow Jones: 49781.23 (-18.6 / -0.04% 🔵)\n- KOSPI: 5198.07 (0.0 / 0.0% ⚪)\n- KOSDAQ: 735.03 (0.0 / 0.0% ⚪)\n- USD/KRW: 1337.51 (+6.0 / +0.45% 🔴)\n\n📰 **주요 이슈 요약**\n글로벌 기술주 중심의 차익 실현 매물이 출회되면서 나스닥 지수가 상대적으로 큰 폭의 조정을 받았습니다. 연말을 앞두고 숨 고르기 장세가 연출되는 모습입니다. 환율은 소폭 상승하며 국내 증시의 외국인 수급에 일부 부담을 줄 수 있습니다.\n\n💡 **국내 시장 영향성**\n미국 기술주 약세의 영향으로 국내 증시 역시 대형 기술주를 중심으로 단기 변동성이 확대될 수 있습니다. 다만 지수 전반의 급락보다는 업종별 순환매 장세에 집중하며 보수적인 접근이 유효한 시점입니다.\n\n오늘도 성공적인 투자 하시고 기분 좋은 하루 보내세요! ✨",
   "recommendations": [
     {
       "name": "삼성전자",
       "ticker": "005930",
       "sector": "반도체",
-      "reason": "미국 나스닥 지수가 연고점 부근에서 견조한 흐름을 보이고 기술주 매수세가 유입됨에 따라, 국내 반도체 대장주인 삼성전자 역시 투자 심리 개선의 수혜를 입을 것으로 예상됩니다.",
-      "action_plan": "시초가 흐름을 확인한 후 저가 매수세 유입 여부를 체크하고, 분할 관점으로 접근하는 것을 추천합니다.",
+      "reason": "미국 기술주 약세로 인해 국내 반도체 대형주 역시 시초가 조정을 받을 수 있으나, 글로벌 IT 수요 회복 기대감 속에서 저가 매수세가 유입될 가능성이 높습니다.",
+      "action_plan": "시초가 낙폭 확대 시 분할 매수 관점으로 접근하고, 환율 상승에 따른 외국인 수급 동향을 실시간으로 체크하세요.",
       "related_stocks": [
         {
           "name": "SK하이닉스",
