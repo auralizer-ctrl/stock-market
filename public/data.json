@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-31 11:53:03",
+  "updated_at": "2027-01-01 11:59:22",
   "indices": {
     "S&P 500": {
-      "price": 7331.44,
-      "change": -61.96,
-      "percent": -0.84
+      "price": 7265.61,
+      "change": -65.83,
+      "percent": -0.9
     },
     "Nasdaq": {
-      "price": 24729.82,
-      "change": -206.51,
-      "percent": -0.83
+      "price": 24493.17,
+      "change": -236.65,
+      "percent": -0.96
     },
     "Dow Jones": {
-      "price": 49962.51,
-      "change": -493.43,
-      "percent": -0.98
+      "price": 49520.78,
+      "change": -441.73,
+      "percent": -0.88
     },
     "KOSPI": {
       "price": 5177.8,
@@ -27,9 +27,9 @@
       "percent": 2.27
     },
     "USD/KRW": {
-      "price": 1330.64,
-      "change": 0.09,
-      "percent": 0.01
+      "price": 1333.61,
+      "change": 0.0,
+      "percent": 0.0
     }
   },
   "news": [],
@@ -39,16 +39,16 @@
       "name": "삼프로TV",
       "desc": "실시간 국내외 금융 시황 & 라이브 경제 뉴스",
       "logo": "🎙️",
-      "embedUrl": "https://www.youtube.com/embed/pYvdMqaO6Lg?autoplay=1&mute=1",
-      "originUrl": "https://www.youtube.com/watch?v=pYvdMqaO6Lg"
+      "embedUrl": "https://www.youtube.com/embed/_yJbjTQoT7k?autoplay=1&mute=1",
+      "originUrl": "https://www.youtube.com/watch?v=_yJbjTQoT7k"
     },
     {
       "id": "syuka",
       "name": "슈카월드",
       "desc": "경제 시사 이슈를 쉽고 재밌게 요약 분석",
       "logo": "🦁",
-      "embedUrl": "https://www.youtube.com/embed/Mac2qvs525c?autoplay=1&mute=1",
-      "originUrl": "https://www.youtube.com/watch?v=Mac2qvs525c"
+      "embedUrl": "https://www.youtube.com/embed/7zzrRlh5r8c?autoplay=1&mute=1",
+      "originUrl": "https://www.youtube.com/watch?v=7zzrRlh5r8c"
     },
     {
       "id": "ytn",
@@ -63,18 +63,18 @@
       "name": "홍춘욱의 쉬운 경제",
       "desc": "이코노미스트의 시장 분석 및 투자 경제학",
       "logo": "📈",
-      "embedUrl": "https://www.youtube.com/embed/5Dhk9iSBOXk?autoplay=1&mute=1",
-      "originUrl": "https://www.youtube.com/watch?v=5Dhk9iSBOXk"
+      "embedUrl": "https://www.youtube.com/embed/aqwT4CRwThY?autoplay=1&mute=1",
+      "originUrl": "https://www.youtube.com/watch?v=aqwT4CRwThY"
     }
   ],
-  "summary": "🌅 2026년 12월 31일 아침 증시 브리핑입니다.\n\n뉴욕증시는 연말 차익실현 매물 출회와 숨 고르기 장세로 3대 지수 모두 하락 마감했습니다. 전일 국내 증시 역시 코스피는 조정을 받았으나 코스닥은 반등하며 차별화된 흐름을 보였습니다. 2026년 마지막 거래일인 오늘, 시장의 변동성에 대비하며 차분한 대응이 필요한 하루입니다.\n\n📈 **주요 증시 현황**\n- S&P 500: 7331.44 (-61.96 / -0.84%) 🔵\n- Nasdaq: 24729.82 (-206.51 / -0.83%) 🔵\n- Dow Jones: 49962.51 (-493.43 / -0.98%) 🔵\n- KOSPI: 5177.8 (-60.64 / -1.16%) 🔵\n- KOSDAQ: 779.11 (+17.31 / +2.27%) 🔴\n- USD/KRW: 1330.64 (+0.09 / +0.01%) 🔴\n\n📰 **주요 이슈 요약**\n1. 뉴욕증시 연말 차익실현: 주요 지수가 조정을 받으며 숨 고르기 국면에 진입했습니다.\n2. 국내 증시 디커플링: 코스피는 약세를 보인 반면 코스닥은 개별 종목 위주로 반등에 성공했습니다.\n\n💡 **국내 시장 영향성**\n글로벌 증시의 약세 마감 영향으로 오늘 국내 증시 역시 시초가 보수적 접근이 필요합니다. 다만 연말 마지막 거래일인 만큼 수급 공백 속에서 개별 테마주 중심의 변동성 장세가 예상되오니 방어적인 투자 전략을 권장합니다.\n\n오늘도 성공적인 투자하시고 좋은 하루 보내세요!",
+  "summary": "🌅 2027년 01월 01일 아침 증시 브리핑입니다.\n\n새해 첫날 글로벌 증시는 뉴욕 증시의 차익 실현 매물 출하로 인해 S&P 500(-0.9%), 나스닥(-0.96%), 다우(-0.88%) 모두 일제히 하락 마감했습니다. 국내 증시 역시 코스피가 1.16% 하락한 반면, 코스닥은 2.27% 상승하며 혼조세를 보였습니다. 원달러 환율은 안정세를 유지하고 있습니다.\n\n📈 주요 증시 현황\n- S&P 500: 7265.61 (-65.83 / -0.9%) 🔵\n- Nasdaq: 24493.17 (-236.65 / -0.96%) 🔵\n- Dow Jones: 49520.78 (-441.73 / -0.88%) 🔵\n- KOSPI: 5177.8 (-60.64 / -1.16%) 🔵\n- KOSDAQ: 779.11 (+17.31 / +2.27%) 🔴\n- USD/KRW: 1333.61 (0.0 / 0.0%) ⚪\n\n📰 주요 이슈 요약\n1. 뉴욕 증시 주요 지수는 연말연시를 앞둔 차익 실현 및 숨 고르기 장세로 약세를 기록했습니다.\n2. 기술주 중심의 나스닥 낙폭이 다소 컸으나, 국내 코스닥 시장은 개별 종목 중심으로 강한 반등세를 보였습니다.\n\n💡 국내 시장 영향성 및 대응\n글로벌 기술주 조정의 영향으로 국내 대형주 역시 시초가 약세 흐름이 나타날 수 있습니다. 다만 환율이 안정되어 있는 만큼, 코스닥 및 개별 성장 테마 중심의 순환매 장세를 염두에 두고 대응하시는 것이 좋겠습니다.\n\n오늘도 성공적인 투자 하세요! 감사합니다.",
   "recommendations": [
     {
       "name": "삼성전자",
       "ticker": "005930",
       "sector": "반도체",
-      "reason": "미국 증시의 기술주 조정 여파로 국내 대형 반도체주 역시 단기 조정을 받을 수 있으나, 연말 연초 수급 변화에 따른 저가 매수세 유입 가능성이 높습니다.",
-      "action_plan": "시초가 약세 출발 시 무리한 추격 매도보다는 분할 관점으로 접근하며, 오후장 수급 유입 여부를 체크하세요.",
+      "reason": "뉴욕 증시의 약세로 인해 글로벌 반도체 및 대형주 전반에 단기 조정 압력이 가해질 수 있으나, 국내 대표 우량주로서 하방 경직성을 확보하며 저가 매수세가 유입될 가능성이 큽니다.",
+      "action_plan": "글로벌 증시 약세에 따른 시초가 눌림목 구간에서 분할 매수 관점으로 접근하시고, 추격 매수는 자제하세요.",
       "related_stocks": [
         {
           "name": "SK하이닉스",
@@ -83,6 +83,23 @@
         {
           "name": "한미반도체",
           "ticker": "042700"
+        }
+      ]
+    },
+    {
+      "name": "LG에너지솔루션",
+      "ticker": "373220",
+      "sector": "이차전지",
+      "reason": "코스닥이 강세를 보인 전일 흐름과 연계하여, 성장주 섹터 내 대형 이차전지 종목들이 수급의 중심에 설 수 있습니다.",
+      "action_plan": "기관 및 외국인 수급 동향을 실시간으로 체크하며 단기 변동성에 유의한 분할 대응을 권장합니다.",
+      "related_stocks": [
+        {
+          "name": "삼성SDI",
+          "ticker": "006400"
+        },
+        {
+          "name": "LG화학",
+          "ticker": "051910"
         }
       ]
     }
